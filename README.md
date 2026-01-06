@@ -1,6 +1,4 @@
-**📊 Vastra Store Sales Data Analysis (2025)**
-
-Interactive Excel Dashboard | Data Analyst Project
+**📊 Vastra Store Sales Data Analysis (2025)** (Interactive Excel Dashboard)
 
 **🧠 Business Problem**
 
